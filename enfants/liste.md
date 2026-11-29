@@ -31,3 +31,4 @@
 | 29 | 18 octobre 2026 |M. | Among Us | 2 |  Red et Red Bordeaux | Dans le vaisseau, deux imposteurs massacrent l'équipage! Red et Red Bordeaux mènent l'enquête ! |
 | 30 | 30 octobre 2026 |M. | Zelda II | 1 |  Hakura Sakura & Floc-Flockh | Deux nouveaux héros se reveillent dans une caverne. Plusieurs génerations ont échoués avant eux à renverser Ganon et vaincre les Miasmes. Au Temple voisin, ils sont encouragés à parcourir les Sanctuaires. |
 | 31 | 1 novembre 2026 |G. | Donjon & Dragons | 1 |  Melon & Snick | Deux monstres de l'Académie sont envoyés récupérer une Fiole des Tenebres auprès d'un prêtre, mais celui-ci n'est pas revenu de la Caverne des Disparus. |
+| 32 | 29 novembre 2026 |M. | Masques | 1 |  Alex & Arnaud le Marionnettiste | Un Droitard attaque la ville dans son armure lance-missile. Il a un diamant au front. Le duo l'affronte en infligeant bien trop de dégats dans la ville! Alex achève le combat seul.e! |
